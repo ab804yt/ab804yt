@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm ab804yt 👋
 
-<!--
-**ab804yt/ab804yt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Aspiring Ethical Hacker  
+💻 Python Learner  
+🚀 Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+### Currently Learning
+- Python
+- Linux
+- Network Security
+- Ethical Hacking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### My Goal
+Building skills in cybersecurity and contributing to open-source projects.
